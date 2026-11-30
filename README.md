@@ -28,3 +28,8 @@ Over 63 million Indian MSMEs, kirana/apparel retailers, and local caterers still
 
 ## Build Summary & AWS Cloud Architecture
 **Khata AI (by Sara AI)** runs on a 100% serverless, multi-tenant **AWS** architecture designed for zero
+## Run locally
+1. Clone the repo
+2. docker compose up
+3. Open http://localhost:3000
+No secret keys needed to see the app. Voice/AI features need keys: copy .env.example to .env and fill placeholders (backend runs on AWS Lambda).
