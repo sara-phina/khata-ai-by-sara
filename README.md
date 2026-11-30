@@ -1,7 +1,7 @@
 # Khata AI (by Sara AI) — Voice-First AI Business Manager & Showroom Sales Assistant
 
 - **Live Working Prototype:** https://staging.dukn4vj48suhk.amplifyapp.com/
-- **Demo Video:** https://youtu.be/8Iom-BwO5A8?si=HBNA9sqJ4smEE5bM
+- **Demo Video:** https://youtube.com/shorts/EGv3KEf7wxw?si=zYaecyQHRRpRXzWX
 - **GitHub Repository:** https://github.com/sara-phina/khata-ai-by-sara
 - **Team:** Seraphina.x (`TM-CC3A3217817`) | **Competition ID:** `AWS-9F997EA7D10E`
 - **Built by:** Prince Rajak (B.Sc. Hons. Instrumentation, Bhaskaracharya College of Applied Sciences, University of Delhi)
