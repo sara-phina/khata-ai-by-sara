@@ -1,0 +1,400 @@
+/* ==========================================================================
+   Khata AI (Powered by Sara AI • SERAFINA)
+   Part A: Additive UI/UX Design Polish (Zero edits to existing CSS rules)
+   - 8px spacing scale, unified font, >=14px text, WCAG AA contrast
+   - 44px min touch targets, visible keyboard focus, semantic colors
+   - Zero chat-over-table / orb-vs-header overlap, glass orb states
+   ========================================================================== */
+
+:root,
+[data-theme="light"] {
+  --ob-sp-1: 8px;
+  --ob-sp-2: 16px;
+  --ob-sp-3: 24px;
+  --ob-sp-4: 32px;
+  --ob-radius: 16px;
+  --ob-shadow: 0 4px 20px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+  --ob-shadow-hover: 0 10px 28px rgba(15, 23, 42, 0.09), 0 2px 6px rgba(15, 23, 42, 0.05);
+  --ob-font: "Plus Jakarta Sans", "Noto Sans Devanagari", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  /* WCAG AA Contrast Light Tokens */
+  --text: #111827;
+  --text-secondary: #334155;
+  --text-muted: #475569;
+
+  /* Strict Semantic Colors */
+  --ob-green: #047857;
+  --ob-orange: #c2410c;
+  --ob-indigo: #4338ca;
+}
+
+[data-theme="dark"] {
+  --ob-shadow: 0 8px 28px rgba(0, 0, 0, 0.42), 0 1px 4px rgba(0, 0, 0, 0.3);
+  --ob-shadow-hover: 0 12px 36px rgba(0, 0, 0, 0.56), 0 2px 8px rgba(124, 58, 237, 0.14);
+
+  /* WCAG AA Contrast Dark Tokens */
+  --text: #f8fafc;
+  --text-secondary: #e2e8f0;
+  --text-muted: #cbd5e1;
+
+  --ob-green: #34d399;
+  --ob-orange: #fb923c;
+  --ob-indigo: #818cf8;
+}
+
+/* 1. Single Unified Font Family + Numeric Alignment + 14px Minimum Floor */
+body,
+button,
+input,
+select,
+textarea,
+.mono,
+.kpi-num,
+.num-r,
+.gs-amt {
+  font-family: var(--ob-font) !important;
+  font-variant-numeric: tabular-nums;
+}
+
+/* 2. Consistent 8px Spacing Scale */
+.workspace {
+  padding: var(--ob-sp-3) var(--ob-sp-3) var(--ob-sp-4);
+}
+@media (max-width: 640px) {
+  .workspace {
+    padding: var(--ob-sp-2) var(--ob-sp-2) var(--ob-sp-3);
+  }
+}
+.home-header {
+  gap: var(--ob-sp-2);
+  margin-bottom: var(--ob-sp-2);
+}
+.kpi-grid,
+.home-bento,
+.home-center-col,
+.home-right-rail,
+.home-split-2,
+.cust-grid,
+.insights-grid {
+  gap: var(--ob-sp-2);
+}
+.qa-grid {
+  gap: var(--ob-sp-1);
+}
+.sara-panel {
+  padding: var(--ob-sp-3);
+  gap: var(--ob-sp-2);
+}
+.sara-hero-inner {
+  gap: var(--ob-sp-3);
+}
+.hero-quick-chips,
+.btn-row,
+.hero-cta-row {
+  gap: var(--ob-sp-1);
+}
+.hero-quick-chips {
+  margin-top: var(--ob-sp-2);
+}
+.ask-dock-wrap {
+  padding: var(--ob-sp-1) var(--ob-sp-2) var(--ob-sp-2);
+}
+
+/* 3. Uniform Card Radius & Soft Shadow + Clean Semantic KPIs */
+.card,
+.kpi,
+.sara-panel,
+.cust-card,
+.sync-card,
+.sheet-table-wrap,
+.lk-table-card,
+.globe-side-col {
+  border-radius: var(--ob-radius);
+  box-shadow: var(--ob-shadow);
+}
+.card:hover,
+.kpi:hover {
+  box-shadow: var(--ob-shadow-hover);
+}
+.kpi {
+  padding: var(--ob-sp-2);
+  gap: var(--ob-sp-1);
+}
+
+/* Semantic Card Colors: Green = Received, Orange = Udhaar, Indigo = Brand/Balance */
+.kpi:nth-child(1) {
+  border-top-color: var(--ob-green);
+}
+.kpi:nth-child(1) .kpi-num {
+  color: var(--ob-green) !important;
+}
+.kpi:nth-child(1) .kpi-ico {
+  background: rgba(5, 150, 105, 0.14);
+  color: var(--ob-green);
+}
+
+.kpi:nth-child(2) {
+  border-top-color: var(--ob-orange);
+}
+.kpi:nth-child(2) .kpi-num {
+  color: var(--ob-orange) !important;
+}
+.kpi:nth-child(2) .kpi-ico {
+  background: rgba(234, 88, 12, 0.14);
+  color: var(--ob-orange);
+}
+
+.kpi:nth-child(4) {
+  border-top-color: var(--ob-indigo);
+}
+.kpi:nth-child(4) .kpi-num {
+  color: var(--ob-indigo) !important;
+}
+.kpi:nth-child(4) .kpi-ico {
+  background: rgba(79, 70, 229, 0.14);
+  color: var(--ob-indigo);
+}
+
+/* 4. Type Hierarchy + Minimum 14px Text */
+.greeting-h1 {
+  font-size: clamp(22px, 2.5vw, 28px);
+  line-height: 1.2;
+  letter-spacing: -0.025em;
+}
+.greeting-summary,
+.cust-meta,
+.kpi-sub,
+.nav-item,
+.seg-btn,
+.btn,
+.hero-q-pill,
+.qa-tile,
+.chip,
+.ask-chip,
+.ctrl-btn,
+.go-btn,
+.go-hint-chip,
+.lk-toggle-pill,
+.search-input,
+.field-in,
+.field-lbl,
+table.excel-tbl,
+.lk-grid-row,
+.gs-row-meta {
+  font-size: 14px !important;
+  line-height: 1.45;
+}
+.ask-input {
+  font-size: 15px !important;
+}
+.section-title {
+  font-size: 18px !important;
+  font-weight: 800;
+}
+.sara-ai-title {
+  font-size: 20px !important;
+}
+.kpi-lbl {
+  font-size: 14px !important;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+.kpi-num {
+  font-size: clamp(24px, 2.8vw, 30px) !important;
+  font-weight: 800;
+  line-height: 1.15;
+}
+.badge,
+.nav-badge,
+.tx-label,
+.pv-k,
+.brand-sub,
+.brand-parent-tag {
+  font-size: 14px;
+}
+
+/* 5. Minimum 44px Accessible Tap Targets & Crisp Keyboard Focus */
+.btn,
+.ctrl-btn,
+.seg-btn,
+.nav-item,
+.chip,
+.m-nav-btn,
+.hero-q-pill,
+.qa-tile,
+.ask-chip,
+.mic-pill,
+.send-btn,
+.go-btn,
+.go-hint-chip,
+.lk-toggle-pill,
+.gs-mini-btn,
+.hero-live-violet,
+.hero-cmd-btn,
+.hero-stock-btn,
+.search-input,
+.field-in,
+.dock-in-wrap {
+  min-height: 44px;
+}
+.ctrl-icon-only,
+.lk-theme-btn,
+.go-close {
+  min-width: 44px;
+  min-height: 44px;
+}
+.top-controls {
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 8px;
+}
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+[tabindex]:focus-visible {
+  outline: 3px solid var(--ob-indigo) !important;
+  outline-offset: 2px;
+  box-shadow: 0 0 0 5px rgba(99, 102, 241, 0.22) !important;
+}
+
+/* 6. Overlap Fixes (Orb never clipped by header; Chat never covers tables or numbers) */
+.globe-overlay {
+  padding-top: calc(16px + env(safe-area-inset-top, 0px)) !important;
+  gap: var(--ob-sp-2);
+}
+.globe-body {
+  min-height: 0;
+  flex: 1;
+}
+.globe-stage {
+  justify-content: flex-start;
+  padding-top: var(--ob-sp-2);
+  padding-bottom: var(--ob-sp-2);
+}
+.globe-canvas-wrap {
+  margin-top: var(--ob-sp-1);
+  flex-shrink: 0;
+}
+@media (min-height: 760px) {
+  .globe-overlay:not(.live-khata) .globe-stage {
+    justify-content: center;
+  }
+}
+
+/* In Live Khata / Sheet view, dock bubbles neatly inside dedicated bottom buffer so table numbers stay 100% visible */
+.globe-overlay.live-khata .lk-table-card {
+  padding-bottom: 0;
+}
+.globe-overlay.live-khata .lk-sheet-scroll {
+  padding-bottom: 112px !important;
+}
+.globe-overlay.live-khata .lk-live-chat-dock {
+  right: 112px;
+  bottom: 16px;
+  max-height: 116px;
+  width: min(440px, calc(100vw - 230px));
+}
+.globe-overlay.live-khata .lk-chat-bubble {
+  font-size: 14px !important;
+  padding: 8px 16px;
+}
+@media (max-width: 720px) {
+  .globe-overlay.live-khata .lk-live-chat-dock {
+    position: static;
+    order: 3;
+    width: 100%;
+    max-height: 110px;
+    margin-top: var(--ob-sp-1);
+  }
+  .globe-overlay.live-khata .lk-sheet-scroll {
+    padding-bottom: 16px !important;
+  }
+  .globe-overlay.live-khata .go-bottom-wrap {
+    padding-right: 92px;
+  }
+}
+
+/* 7. Polished Dark Translucent Glass Sphere with Violet Rim Light & Top-Right Highlight */
+.globe-box,
+.globe-canvas-wrap {
+  position: relative;
+  background: radial-gradient(circle at 50% 50%, rgba(16, 12, 34, 0.72) 0%, rgba(10, 7, 24, 0.56) 46%, rgba(124, 58, 237, 0.16) 64%, transparent 74%);
+  box-shadow: 0 0 42px rgba(124, 58, 237, 0.34);
+  transition: transform 0.35s ease, box-shadow 0.35s ease, filter 0.35s ease;
+}
+.globe-canvas-wrap::before {
+  content: "";
+  position: absolute;
+  inset: 14.5%;
+  border-radius: 50%;
+  box-shadow:
+    inset -8px 10px 20px rgba(255, 255, 255, 0.14),
+    inset 0 0 0 1.5px rgba(196, 181, 253, 0.62);
+  pointer-events: none;
+  z-index: 2;
+}
+.globe-box::after,
+.globe-canvas-wrap::after {
+  content: "";
+  position: absolute;
+  top: 22%;
+  right: 25%;
+  left: auto;
+  bottom: auto;
+  width: 18%;
+  height: 11%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse at center, rgba(255, 255, 255, 0.56) 0%, rgba(221, 214, 254, 0.16) 58%, transparent 100%);
+  transform: rotate(-30deg);
+  filter: none;
+  pointer-events: none;
+  z-index: 3;
+}
+
+@keyframes obOrbIdle {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.028); }
+}
+@keyframes obOrbListen {
+  0%, 100% { transform: scale(1); box-shadow: 0 0 40px rgba(139, 92, 246, 0.52); }
+  50% { transform: scale(1.055); box-shadow: 0 0 60px rgba(168, 85, 247, 0.78); }
+}
+@keyframes obOrbThink {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.22); }
+}
+@keyframes obOrbSpeak {
+  0%, 100% { box-shadow: 0 0 42px rgba(124, 58, 237, 0.55); }
+  50% { box-shadow: 0 0 58px rgba(167, 139, 250, 0.8); }
+}
+
+.orbbrowser-orb--idle {
+  animation: obOrbIdle 4.2s ease-in-out infinite;
+}
+.orbbrowser-orb--listening {
+  animation: obOrbListen 1.25s ease-in-out infinite;
+}
+.orbbrowser-orb--thinking {
+  animation: obOrbThink 1.1s ease-in-out infinite;
+}
+.orbbrowser-orb--speaking {
+  animation: obOrbSpeak 0.9s ease-in-out infinite;
+}
+
+/* Reduced Motion Respect */
+@media (prefers-reduced-motion: reduce) {
+  .orbbrowser-orb--idle,
+  .orbbrowser-orb--listening,
+  .orbbrowser-orb--thinking,
+  .orbbrowser-orb--speaking,
+  .sara-panel::before,
+  .sara-ai-title,
+  .globe-box::before,
+  .go-sonar,
+  .led-ring,
+  .gs-live-dot {
+    animation: none !important;
+    transition: none !important;
+  }
+}
