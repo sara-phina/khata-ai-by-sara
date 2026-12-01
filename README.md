@@ -24,7 +24,7 @@ Over 63 million Indian MSMEs, kirana/apparel retailers, and local caterers still
    - Live price bargaining routed to the shop owner's screen for instant Approve / Counter / Decline
    - Voice/touch customer detail capture, dynamic UPI QR + Cash checkout, live paper tax invoice, and digital rubber-stamp receipt
    - Animated 3D Sara orb synchronized with speech output
-
+4. Bid feature it's especially for India market if aa customer wants to take that product at lower cost the agent sends the request to the owner and takes approval and sells the product at that price .
 ---
 
 ## Build Summary & AWS Cloud Architecture
