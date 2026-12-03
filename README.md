@@ -3,6 +3,9 @@
 - **Live Working Prototype:** https://staging.dukn4vj48suhk.amplifyapp.com/
 - **Demo Video:** https://youtube.com/shorts/EGv3KEf7wxw?si=zYaecyQHRRpRXzWX
 - **GitHub Repository:** https://github.com/sara-phina/khata-ai-by-sara
+- ## System Architecture
+- <img width="1672" height="941" alt="Khata AI Voice-First Retail Architecture (1)" src="https://github.com/user-attachments/assets/cef41dc1-925c-4421-b773-ca9f92ca8687" />
+
 - **Team:** Seraphina.x (`TM-CC3A3217817`) | **Competition ID:** `AWS-9F997EA7D10E`
 - - **Official Product Commercial:(AI GENERATED )** https://youtu.be/VMd4nfsO5y4
 - **Built by:** Prince Rajak (B.Sc. Hons. Instrumentation, Bhaskaracharya College of Applied Sciences, University of Delhi)
